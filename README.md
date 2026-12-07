@@ -2,6 +2,10 @@
 
 # Laravel Go Zapier
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-zapier?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-zapier/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-zapier/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-zapier/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-zapier?style=flat-square)](LICENSE.md)
+
 [Zapier](https://zapier.com) client for [Laravel for Go](https://go.laravel.com): send data to named Catch Hooks, and manage zaps, tasks and the profile through the API.
 
 Go port of [jeffersongoncalves/laravel-zapier](https://github.com/jeffersongoncalves/laravel-zapier).
